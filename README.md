@@ -1,6 +1,6 @@
-[![Rename the Planet](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369)
-[![Rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/aint965/rename-the-planet/rank.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369)
-[![Reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/aint965/rename-the-planet/reward.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369)
+[![make.fun · u-motasimfuad-rename-the-planet-094b0369](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/aint965/u-motasimfuad-rename-the-planet-094b0369-xingchi/rank.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/aint965/u-motasimfuad-rename-the-planet-094b0369-xingchi/reward.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
 
 # Rename the Planet — Jupiter, "The Hoarder"
 
